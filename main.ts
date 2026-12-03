@@ -92,6 +92,7 @@ circle(W / 2 - 105, H / 2 + 55, 35, 255, 190, 190);
 circle(W / 2 + 105, H / 2 + 55, 35, 255, 190, 190);
 
 // ---------- PNG encoder ----------
+// Revised in a second assistant pass: added encoder for valid PNG output.
 
 function crc32(buf: Buffer): number {
   let crc = 0xFFFFFFFF;
